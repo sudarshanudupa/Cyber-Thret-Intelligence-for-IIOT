@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+models/
+uploads/
+backend_start.err
+backend_start.log
+sample_input_template.csv
+node_modules/
+frontend_start.log
+frontend_start.log
+frontend_dev.err
+frontend_dev.log
+dist/
